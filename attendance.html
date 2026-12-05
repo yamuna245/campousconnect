@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Attendance | CampusConnect</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header><a class="brand" href="index.html">CampusConnect</a><nav class="nav"><a href="index.html">Dashboard</a><a href="profile.html">Profile</a><a href="courses.html">Courses</a><a href="assignments.html">Assignments</a><a href="attendance.html">Attendance</a><a href="announcements.html">Announcements</a></nav></header>
+  <main class="container">
+    <h1>Attendance Calculator</h1>
+    <div class="card">
+      <form id="attendanceForm">
+        <label for="total">Total classes</label>
+        <input type="number" id="total" min="1" step="1" required>
+        <label for="present">Classes attended</label>
+        <input type="number" id="present" min="0" step="1" required>
+        <button>Calculate</button>
+      </form>
+      <h2 id="attendanceResult" role="status"></h2>
+    </div>
+  </main>
+  <footer>CampusConnect • Student Learning Portal</footer>
+  <script src="attendance.js"></script>
+</body>
+</html>
