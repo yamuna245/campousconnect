@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Profile | CampusConnect</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header><a class="brand" href="index.html">CampusConnect</a><nav class="nav"><a href="index.html">Dashboard</a><a href="profile.html">Profile</a><a href="courses.html">Courses</a><a href="assignments.html">Assignments</a><a href="attendance.html">Attendance</a><a href="announcements.html">Announcements</a></nav></header>
+  <main class="container">
+    <h1>My Profile</h1>
+    <div class="card">
+      <form id="profileForm">
+        <label for="studentName">Name (demo name only)</label>
+        <input id="studentName" required maxlength="60">
+        <label for="department">Department</label>
+        <input id="department" required maxlength="60">
+        <button>Save Profile</button>
+      </form>
+      <p id="profileResult" role="status"></p>
+    </div>
+  </main>
+  <footer>CampusConnect • Student Learning Portal</footer>
+  <script src="profile.js"></script>
+</body>
+</html>
