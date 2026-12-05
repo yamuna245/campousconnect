@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Assignments | CampusConnect</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header><a class="brand" href="index.html">CampusConnect</a><nav class="nav"><a href="index.html">Dashboard</a><a href="profile.html">Profile</a><a href="courses.html">Courses</a><a href="assignments.html">Assignments</a><a href="attendance.html">Attendance</a><a href="announcements.html">Announcements</a></nav></header>
+  <main class="container">
+    <h1>My Assignments</h1>
+    <div class="card">
+      <form id="taskForm">
+        <label for="task">Assignment name</label>
+        <input id="task" required maxlength="100">
+        <button>Add Assignment</button>
+      </form>
+      <ul id="tasks"></ul>
+    </div>
+  </main>
+  <footer>CampusConnect • Student Learning Portal</footer>
+  <script src="assignments.js"></script>
+</body>
+</html>
