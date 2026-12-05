@@ -1,0 +1,25 @@
+* { box-sizing: border-box; }
+:root { --bg: #f4f6fc; --card: #fff; --text: #24324b; --accent: #6255d8; --line: #dce1ee; }
+body.dark { --bg: #151b2b; --card: #222b40; --text: #edf0ff; --accent: #a99dff; --line: #414b65; }
+body { margin: 0; font-family: system-ui, Arial, sans-serif; background: var(--bg); color: var(--text); }
+header { background: #19243e; padding: 18px 5%; display: flex; align-items: center; justify-content: space-between; gap: 20px; flex-wrap: wrap; }
+.brand { color: white; font-size: 23px; font-weight: 800; text-decoration: none; }
+.nav { display: flex; flex-wrap: wrap; gap: 12px; }
+.nav a { color: #e1e7ff; text-decoration: none; padding: 7px; }
+.nav a:hover { background: #39486b; border-radius: 6px; }
+.container { max-width: 1100px; margin: auto; padding: 30px 20px; }
+.hero { background: linear-gradient(125deg, #6255d8, #8474ef); color: white; padding: 30px; border-radius: 18px; margin-bottom: 24px; }
+.hero h1 { margin: 10px 0; font-size: clamp(26px, 4vw, 38px); }
+.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 18px; }
+.card { background: var(--card); border: 1px solid var(--line); padding: 22px; border-radius: 14px; box-shadow: 0 5px 20px #19243e0b; margin-bottom: 14px; }
+.card h2 { margin-top: 0; }
+.card a { color: var(--accent); font-weight: 600; }
+label { display: block; margin: 12px 0 5px; font-weight: 600; }
+input, select { width: 100%; padding: 11px; border: 1px solid var(--line); border-radius: 8px; background: var(--card); color: var(--text); font: inherit; }
+button { background: #6255d8; color: white; border: 0; padding: 10px 16px; border-radius: 8px; font: inherit; cursor: pointer; }
+form button { margin-top: 14px; }
+.hero button { background: white; color: #493bc1; }
+li { margin: 10px 0; overflow-wrap: anywhere; }
+li button { margin-left: 12px; padding: 5px 10px; }
+footer { text-align: center; padding: 24px; font-size: 14px; }
+@media (max-width: 550px) { header { align-items: flex-start; } .container { padding: 18px 12px; } .hero { padding: 20px; } }
